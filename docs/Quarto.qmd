@@ -13,12 +13,21 @@ execute:
 ```{r}
 #| label: load-data
 #| include: false
+
+###JK: Please add your processed CSV files to GitHub. ###
+# Neither CSV is currently tracked in the repository, so someone downloading the project cannot render this report. Add h1.csv and h2.csv from Data/processed_data, commit, and push them.
+###  End of comment ###
+
 library(ggplot2)
 library(ggrain)
 library(psych)
 
-H1 <- read.csv("Data/Processed_Data/h1.csv")
-H2 <- read.csv("Data/Processed_Data/h2.csv")
+###JK: I just learned this, but it turns out you can use ../ to go up one folder! ###
+# Since this QMD is in docs, ../ takes us back to the project folder, where we can access Data/processed_data. I updated both paths below.
+###  End of comment ###
+
+H1 <- read.csv("../Data/processed_data/h1.csv")
+H2 <- read.csv("../Data/processed_data/h2.csv")
 ```
 
 ## Hypothesis 1
