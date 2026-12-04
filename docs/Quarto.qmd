@@ -22,9 +22,6 @@ library(ggplot2)
 library(ggrain)
 library(psych)
 
-###JK: I just learned this, but it turns out you can use ../ to go up one folder! ###
-# Since this QMD is in docs, ../ takes us back to the project folder, where we can access Data/processed_data. I updated both paths below.
-###  End of comment ###
 
 H1 <- read.csv("../Data/processed_data/h1.csv")
 H2 <- read.csv("../Data/processed_data/h2.csv")
